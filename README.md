@@ -53,6 +53,17 @@ This project was completed as part of the AnalystLab Africa Data Analytics Inter
 - Matrix/Table — Regional & Category Sales Breakdown
 - Interactive slicers — Region, Category, Year, Country
 
+  ## 🖼️ Dashboard Screenshots
+
+### Overview Page
+![Overview Dashboard](page1_overview.png)
+
+### Regional & Category Analysis
+![Regional Analysis](page2_regional.png)
+
+### Executive Summary
+![Executive Summary](page3_executive_summary.png)
+
 ## 💡 Key Insights
 
 - The **Central region** generates nearly $3M in sales — almost 3x the next-highest region.
