@@ -148,7 +148,7 @@ This page was developed as part of the Week 3 advanced analysis.
 
 ### Advanced Business Analysis
 
-![Advanced Business Analysis](page4_advanced_analysis.png)
+![Advanced Business Analysis](page4_Advanced_analysis.png)
 
 ## 💡 Key Insights
 
